@@ -1,0 +1,149 @@
+{
+  "matches": 409,
+  "split": {
+    "train": {
+      "matches": 325,
+      "windows": 3979380,
+      "attacks": 91896
+    },
+    "validation": {
+      "matches": 31,
+      "windows": 376550,
+      "attacks": 9193
+    },
+    "test": {
+      "matches": 49,
+      "windows": 599859,
+      "attacks": 14566
+    },
+    "reserve": {
+      "matches": 4,
+      "windows": 49871,
+      "attacks": 910
+    }
+  },
+  "spawns": {
+    "2": [
+      -6920.0,
+      -6152.0
+    ],
+    "3": [
+      6626.0,
+      5733.0
+    ]
+  },
+  "opening_train_only": {
+    "all": {
+      "n": 3227,
+      "num_near": 17,
+      "median_distance": 8795.5
+    },
+    "windrunner": {
+      "n": 140,
+      "num_near": 0,
+      "median_distance": 9166.0
+    },
+    "void_spirit": {
+      "n": 66,
+      "num_near": 0,
+      "median_distance": 8821.2
+    },
+    "monkeyking": {
+      "n": 70,
+      "num_near": 1,
+      "median_distance": 8490.8
+    },
+    "kez": {
+      "n": 98,
+      "num_near": 0,
+      "median_distance": 7780.3
+    }
+  },
+  "central_region_train_only": {
+    "windrunner": {
+      "sampled": 140,
+      "three_observations": 140,
+      "central_at_least_three_times": 4
+    },
+    "void_spirit": {
+      "sampled": 66,
+      "three_observations": 66,
+      "central_at_least_three_times": 50
+    },
+    "monkeyking": {
+      "sampled": 71,
+      "three_observations": 71,
+      "central_at_least_three_times": 12
+    },
+    "kez": {
+      "sampled": 98,
+      "three_observations": 98,
+      "central_at_least_three_times": 2
+    }
+  },
+  "teacher_train_only": {
+    "games": 8,
+    "plans": 27645,
+    "mid_moves_before_30s": 1497,
+    "near_start_mid_moves": 257
+  },
+  "scenarios": {
+    "script": {
+      "games": 4,
+      "hits": 23,
+      "attacks": 151,
+      "near_s": null,
+      "first_seen": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "mean_realtime_x": 6.4,
+      "mean_elapsed_s": 52.81
+    },
+    "free": {
+      "games": 4,
+      "hits": 2,
+      "attacks": 28,
+      "near_s": 8.47,
+      "first_seen": [
+        108.4,
+        64.4,
+        null,
+        112.0
+      ],
+      "mean_realtime_x": 5.7,
+      "mean_elapsed_s": 57.79
+    },
+    "lane": {
+      "games": 4,
+      "hits": 15,
+      "attacks": 181,
+      "near_s": 68.0,
+      "first_seen": [
+        28.4,
+        28.0,
+        28.8,
+        28.8
+      ],
+      "mean_realtime_x": 6.26,
+      "mean_elapsed_s": 54.44
+    },
+    "focus": {
+      "games": 4,
+      "hits": 6,
+      "attacks": 14,
+      "near_s": 84.8,
+      "first_seen": [
+        28.4,
+        28.0,
+        29.2,
+        28.4
+      ],
+      "mean_realtime_x": 5.57,
+      "mean_elapsed_s": 57.91
+    }
+  },
+  "live_count": 16
+}
