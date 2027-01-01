@@ -1,0 +1,25 @@
+{
+  "item_ward_observer": {
+    "AbilityCooldown": "1.0",
+    "ItemCost": "0",
+    "ItemInitialCharges": "1",
+    "ItemStockMax": "4",
+    "ItemStockInitial": "2",
+    "ItemStockTime": "135.0",
+    "lifetime": "360",
+    "vision_range_tooltip": "1600",
+    "duration_minutes_tooltip": "6"
+  },
+  "item_ward_sentry": {
+    "AbilityCooldown": "1.0",
+    "ItemCost": "50",
+    "ItemInitialCharges": "1",
+    "ItemStockMax": "8",
+    "ItemStockInitial": "3",
+    "ItemStockTime": "70",
+    "lifetime": "420",
+    "vision_range": "0",
+    "duration_minutes_tooltip": "7"
+  },
+  "item_ward_dispenser": {}
+}

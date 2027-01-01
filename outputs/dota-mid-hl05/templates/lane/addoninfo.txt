@@ -1,0 +1,11 @@
+"AddonInfo"
+{
+    "addonname" "midlab"
+    "maps" "dota"
+    "TeamCount" "2"
+    "MinPlayers" "2"
+    "MaxPlayers" "2"
+    "EnablePickRules" "1"
+    "IsPlayable" "1"
+    "dota" { "MaxPlayers" "2" }
+}

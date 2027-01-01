@@ -1,0 +1,111 @@
+{
+  "lua_sha256": "d0b05f657d3c71a35de196b4628291e6f1d48d0573b4e0febd3b1b17c49f3b89",
+  "name": "trio93",
+  "parents": [
+    "levelup",
+    "duel75new"
+  ],
+  "player": {
+    "config": {
+      "axe": 1,
+      "burn": true,
+      "clockMix": 1.0,
+      "collect": false,
+      "denyPlan": true,
+      "etaBias": 0.0,
+      "mix": 0.0,
+      "opening": [
+        "item_quelling_blade",
+        "item_circlet",
+        "item_circlet",
+        "item_branches",
+        "item_branches",
+        "item_branches"
+      ],
+      "rate": 0.33
+    },
+    "heroes": {
+      "dragon_knight": {
+        "early": 0.32631,
+        "earlyDn": 0.48541,
+        "etaBias": -0.00159,
+        "follow": 0.1959,
+        "miss": 0.29294,
+        "patience": 0.07604,
+        "pressure": 0.14523,
+        "race": 0,
+        "reach": 161.35742,
+        "reserve": 0.72496,
+        "retry": 1.02906,
+        "skills": [
+          "dragon_knight_elder_dragon_form",
+          "dragon_knight_breathe_fire",
+          "dragon_knight_wyrms_wrath",
+          "dragon_knight_dragon_tail"
+        ],
+        "wyrmPower": 9.6
+      },
+      "ember_spirit": {
+        "projOnly": false,
+        "race": 0.84,
+        "rateCreep": 1.0,
+        "skills": [
+          "ember_spirit_flame_guard",
+          "ember_spirit_sleight_of_fist",
+          "ember_spirit_searing_chains"
+        ]
+      },
+      "nevermore": {
+        "race": 0,
+        "skills": [
+          "nevermore_shadowraze1",
+          "nevermore_dark_lord",
+          "nevermore_frenzy"
+        ]
+      },
+      "puck": {
+        "blinkAway": true,
+        "onePhase": true,
+        "projOnly": false,
+        "race": 0.84,
+        "rateCreep": 1.0,
+        "skills": [
+          "puck_illusory_orb",
+          "puck_phase_shift",
+          "puck_waning_rift"
+        ]
+      },
+      "void_spirit": {
+        "early": 0.28928,
+        "earlyDn": 0.45784,
+        "etaBias": -0.01321,
+        "follow": 0.17681,
+        "miss": 0.27267,
+        "patience": 0.08331,
+        "pressure": 0.1569,
+        "projOnly": false,
+        "race": 0.84,
+        "rateCreep": 1.0,
+        "reach": 163.53365,
+        "reserve": 0.77345,
+        "retry": 1.04051,
+        "skills": [
+          "void_spirit_resonant_pulse",
+          "void_spirit_dissimilate",
+          "void_spirit_aether_remnant"
+        ]
+      },
+      "windrunner": {
+        "race": 0,
+        "skills": [
+          "windrunner_windrun",
+          "windrunner_powershot",
+          "windrunner_shackleshot"
+        ]
+      }
+    },
+    "source": "build_trio93"
+  },
+  "profile_sha256": "cee8da7dfa07a107368996e5bf1e5a52574d8421489c1cd0d8d2c889b2079d70",
+  "reason": "Two timing comparisons supported the correction on Void Spirit, Puck and Ember Spirit."
+}

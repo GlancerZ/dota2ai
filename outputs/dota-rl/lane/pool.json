@@ -1,0 +1,12 @@
+{
+  "event": "DreamLeague Season 30",
+  "snapshot": "2026-12-14",
+  "source": "https://dotafuel.com/tournaments/dreamleague-30-2026/heroes",
+  "roles": [
+    [["monkey_king",52],["kez",69]],
+    [["windrunner",100],["void_spirit",54]],
+    [["magnataur",67],["sand_king",66]],
+    [["earthshaker",60],["dark_willow",61]],
+    [["witch_doctor",82],["shadow_demon",63]]
+  ]
+}

@@ -1,0 +1,4 @@
+# Versions used by the offline checks on CPython 3.11.
+numpy==2.4.6
+torch==2.15.0
+lupa==2.8

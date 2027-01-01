@@ -1,0 +1,5 @@
+"DOTAAbilities"
+{
+    "item_ward_observer" { "ItemStockMax" "0" "ItemStockInitial" "2" "ItemStockTime" "0" "ItemInitialStockTime" "0" }
+    "item_ward_sentry"   { "ItemStockMax" "0" "ItemStockInitial" "2" "ItemStockTime" "0" "ItemInitialStockTime" "0" }
+}

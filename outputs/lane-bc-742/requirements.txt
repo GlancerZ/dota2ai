@@ -1,0 +1,5 @@
+torch==2.15.0
+numpy==2.4.6
+gem-dota==0.18.2
+lupa==2.8
+zstandard==0.26.0

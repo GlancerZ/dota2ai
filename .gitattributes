@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.py text eol=lf
+# Lua is assembled verbatim. Trailing blank lines are part of the recorded SHA-256 values.
+*.lua text eol=lf whitespace=-blank-at-eof
+*.sh text eol=lf
+*.command text eol=lf
